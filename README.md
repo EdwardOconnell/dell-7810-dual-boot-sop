@@ -132,7 +132,7 @@ Internet speed went from about 94 Mbps to 878 Mbps after replacing a damaged cab
 - **Symptom:** about 92–94 Mbps both down **and** up on a gigabit plan. The BE88U's built-in speed test showed 93.66 / 94.17 Mbps.
 - **Why it matters:** an almost identical speed in both directions, just under 100, means the Ethernet link dropped to 100 Mbps. That points to a bad cable, not the internet service.
 - **Cause:** a creased flat "CAT7" cable between the Cox/Spectrum gateway and the RT-BE88U's WAN port.
-- **Fix:** swap in a round cable. The router test then showed **877.85 / 114.52 Mbps**. Cable Matters Cat 8 cables (10 ft, 2-pack) arrive Dec 7 as the permanent replacement.
+- **Fix:** swap in a round cable. The router test then showed **877.85 / 114.52 Mbps**. Cable Matters Cat 8 cables (10 ft, 2-pack) were installed on Dec 7, 2026 as the permanent replacement.
 
 ### 3b. Wi-Fi 7 USB adapter shows no networks (Windows)
 
@@ -483,7 +483,7 @@ timedatectl | grep synchronized            # yes
 ### Open items
 
 - [ ] Apply the UEFI dbx update in Firmware Updater, then reboot
-- [ ] Install the Cat 8 cable between the gateway and the BE88U; rerun the router speed test
+- [ ] Rerun the router speed test on the new Cat 8 cable (installed Dec 7, 2026) and confirm the BE88U WAN port links at 1 Gbps or faster
 - [ ] Choose a Bluetooth adapter: ASUS USB-BT500 (works now) or USB-BT600 (Bluetooth 6.0; full support expected with the 7.3 HWE kernel, about Feb 2027)
 - [ ] Plexura server hardening: SSH key-only login, ufw firewall, DHCP reservation on the BE88U, automatic security updates
 - [ ] Windows 27H2 (expected about Oct 2027) will be a full OS swap and will need the hardware-check bypass again
